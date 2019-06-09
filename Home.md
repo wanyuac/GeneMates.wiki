@@ -1,0 +1,1 @@
+Welcome to the GeneMates wiki! This wiki offers a tutorial on applying GeneMates to identification of horizontal gene co-transfer (HGcoT) between bacteria. An introduction to GeneMates is in its [README](https://github.com/wanyuac/GeneMates).
