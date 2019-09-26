@@ -1,0 +1,1 @@
+As its name indicates, the function comparePvalues draws a plot to compare unadjusted p-values from LMMs (control for population structure) and PLMs (without control for population structure). This function aims to evaluate the effect of controlling for population structure in association analysis.
