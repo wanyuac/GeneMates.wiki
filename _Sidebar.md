@@ -1,2 +1,2 @@
 * [Visualisation](https://github.com/wanyuac/GeneMates/wiki/Visualisation)
-  - [comparePvalues](https://github.com/wanyuac/GeneMates/wiki/comparePvalues)
+ - [comparePvalues](https://github.com/wanyuac/GeneMates/wiki/comparePvalues)
