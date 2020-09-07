@@ -1,4 +1,4 @@
 - [Home](https://github.com/wanyuac/GeneMates/wiki)  
+- [中文介绍](https://github.com/wanyuac/GeneMates/wiki/%E4%B8%AD%E6%96%87%E4%BB%8B%E7%BB%8D)  
 - Visualisation  
   - [comparePvalues](https://github.com/wanyuac/GeneMates/wiki/comparePvalues)   
-- [中文介绍](https://github.com/wanyuac/GeneMates/wiki/%E4%B8%AD%E6%96%87%E4%BB%8B%E7%BB%8D)
